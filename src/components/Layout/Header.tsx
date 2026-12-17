@@ -58,7 +58,7 @@ const Header: React.FC = () => {
         link.rel = 'icon';
         document.head.appendChild(link);
       }
-      link.href = websiteInfo?.favicon ?? '/favicon.ico';
+      link.href = '/collegeathlete.png';
     };
 
     setFavicon();

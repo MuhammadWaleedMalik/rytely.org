@@ -5,26 +5,26 @@ import { LanguageProvider } from './contexts/LanguageContext';
 import Header from './components/Layout/Header';
 import Footer from './components/Layout/Footer';
 import ProtectedRoute from './components/ProtectedRoute';
-import Home from './pages/Home';
-import About from './pages/About';
-import Login from './pages/Login';
-import Signup from './pages/Signup';
-import Privacy from './pages/Privacy';
-import Blog from './pages/Blog';
-import Contact from './pages/Contact';
-import Cookies from './pages/Cookies';
-import Terms from './pages/Terms';
+import Home from './views/Home';
+import About from './views/About';
+import Login from './views/Login';
+import Signup from './views/Signup';
+import Privacy from './views/Privacy';
+import Blog from './views/Blog';
+import Contact from './views/Contact';
+import Cookies from './views/Cookies';
+import Terms from './views/Terms';
 
-import FAQs from './pages/Faqs';
+import FAQs from './views/Faqs';
 
 
-import Accessanduse from './pages/Accessanduse';
-import Team from './pages/Teams';
-import JoinTeams from './pages/Services/JoinTeams';
-import Fans from './pages/Services/Fans';
-import AthleteQA from './pages/Services/AthleteQA';
-import LiveGames from './pages/Services/LiveGames';
-import SportsQA from './pages/Services/SportsQA';
+import Accessanduse from './views/Accessanduse';
+import Team from './views/Teams';
+import JoinTeams from './views/Services/JoinTeams';
+import Fans from './views/Services/Fans';
+import AthleteQA from './views/Services/AthleteQA';
+import LiveGames from './views/Services/LiveGames';
+import SportsQA from './views/Services/SportsQA';
 
 
 
